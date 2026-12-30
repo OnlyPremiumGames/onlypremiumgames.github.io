@@ -5,12 +5,14 @@ function listComponent(dataUrl, idField = 'id') {
         count: 15,
         itemId: null,
         allItems: [],
-        async init() {
+        applyHash() {
             const match = window.location.hash.match(/^#\/(\d+)/);
-            if (match) {
-                this.itemId = match[1];
-            }
-            const data = await (await fetch(dataUrl)).json();
+            this.itemId = match ? match[1] : null;
+        },
+        async init() {
+            this.applyHash();
+            window.addEventListener('hashchange', this.applyHash.bind(this));
+            const data = await (await fetch(dataUrl, { cache: 'no-store' })).json();
             this.items = data;
             this.allItems = data;
         },
