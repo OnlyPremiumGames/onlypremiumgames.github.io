@@ -15,6 +15,7 @@
     <link rel="stylesheet" type="text/css" href="/css/style.css">
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <script defer async data-host="onlypremium.games" src="https://liteanalytics.com/lite.js"></script>
+    <script src="/js/listComponent.js"></script>
 </head>
 
 <body>
@@ -40,25 +41,13 @@
             &nbsp;&nbsp;&nbsp;
             <a href="contact.html">Contact</a>
         </h3>
-        <div x-data="{
-                      posts: [],
-                      search: '',
-                      count: 30,
-                      showMore: false,
-                      get filteredPosts() {
-                        let result = this.posts.filter(g => g.title.toLowerCase().includes(this.search.toLowerCase()));
-                        this.showMore = result.length > this.count;
-                        return result.splice(0,  Math.min(result.length, this.count));
-                      },
-                      resetCount() {
-                        this.count = 30;
-                      }
-                      }" x-init="posts = await (await fetch('/data/beta.json')).json();">
+
+        <div x-data="listComponent('/data/beta.json', 'id')" x-init="init()">
             <input type="text" x-model="search" placeholder="Search..." x-on:input="resetCount">
 
             <table>
-                <template x-if="posts.length > 0">
-                    <template x-for="post in filteredPosts">
+                <template x-if="items.length > 0">
+                    <template x-for="post in filteredItems">
                         <tbody>
                             <tr>
                                 <td class="app-icon no-border">
@@ -88,7 +77,7 @@
                     <tr>
                         <td class="no-border" colspan="3">
                             <span class="buttons">
-                                <a class="button button-color float-left" x-show="showMore" x-on:click="count += 30">
+                                <a class="button button-color float-left" x-show="showMore" x-on:click="showAllItems">
                                     More ...
                                 </a>
                                 <a class="button button-color float-right" x-on:click="scrollTop">

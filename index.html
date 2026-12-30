@@ -15,6 +15,7 @@
     <link rel="stylesheet" type="text/css" href="/css/style.css">
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <script defer async data-host="onlypremium.games" src="https://liteanalytics.com/lite.js"></script>
+    <script src="/js/listComponent.js"></script>
 </head>
 
 <body>
@@ -41,12 +42,12 @@
             <a href="contact.html">Contact</a>
         </h3>
 
-        <div x-data="gameList()" x-init="init()">
+        <div x-data="listComponent('/data/list.json', 'id')" x-init="init()">
             <input type="text" x-model="search" placeholder="Search..." x-on:input="resetCount">
 
             <table>
-                <template x-if="games.length > 0">
-                    <template x-for="game in filteredGames">
+                <template x-if="items.length > 0">
+                    <template x-for="game in filteredItems">
                         <tbody>
                             <tr>
                                 <template x-if="game.hasOwnProperty('icon')">
@@ -117,7 +118,7 @@
                     <tr>
                         <td class="no-border" colspan="4">
                             <span class="buttons">
-                                <a class="button button-color float-left" x-show="showMore" x-on:click="showAllGames">
+                                <a class="button button-color float-left" x-show="showMore" x-on:click="showAllItems">
                                     More ...
                                 </a>
                                 <a class="button button-color float-right" x-on:click="scrollTop">
@@ -129,59 +130,6 @@
                 </tfoot>
             </table>
         </div>
-
-        <script>
-            function gameList() {
-                return {
-                    games: [],
-                    search: '',
-                    count: 15,
-                    gameId: null,
-                    allGames: [],
-                    async init() {
-                        const match = window.location.hash.match(/^#\/(\d+)/);
-                        if (match) {
-                            this.gameId = match[1];
-                        }
-                        const data = await (await fetch('/data/list.json')).json();
-                        this.games = data;
-                        this.allGames = data;
-                    },
-                    get filteredGames() {
-                        let filtered = this.games;
-                        if (this.gameId) {
-                            filtered = filtered.filter(g => String(g.id) === this.gameId);
-                        }
-                        if (this.search) {
-                            filtered = filtered.filter(g => g.title.toLowerCase().includes(this.search.toLowerCase()));
-                        }
-                        return filtered.slice(0, this.count);
-                    },
-                    get showMore() {
-                        // Always show "More" if filtered by ID, or if there are more games to show
-                        if (this.gameId) return true;
-                        let filtered = this.games;
-                        if (this.search) {
-                            filtered = filtered.filter(g => g.title.toLowerCase().includes(this.search.toLowerCase()));
-                        }
-                        return filtered.length > this.count;
-                    },
-                    resetCount() {
-                        this.count = 15;
-                    },
-                    showAllGames() {
-                        if (this.gameId) {
-                            this.gameId = null;
-                            this.games = this.allGames;
-                            this.count = 15;
-                            window.location.hash = '';
-                        } else {
-                            this.count += 15;
-                        }
-                    }
-                }
-            }
-        </script>
 
         <script>
             function convertDate(jsonDate) {
