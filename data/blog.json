@@ -1,5 +1,94 @@
 [
   {
+    "id": 10,
+    "title": "Best games of 2026",
+    "icon": "img/logo.png",
+    "date": "2026-12-30",
+    "verdict": [
+      "I think it's quite obvious from my finished games list which games I enjoyed the most in 2026. The tricky part was picking just one.<br/><br/>",
+      "<b>My overall best game of the year 2026 is:</b><br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/club-soko/id6738053780\" target=\"_blank\">Club Soko</a>",
+      " - The thing with Club Soko is that I can't even describe why I like it so much. When I saw the first trailer, I liked it, but wasn't exactly sold or blown away. ",
+      "But the very second I started playing, it cast a spell on me and didn't let go until I (with a friend's help) uncovered all of its secrets. ",
+      "The magic, the secrets, and the brilliant game and puzzle design all add up to my game of the year 2026.<br/><br/>",
+      "<b>Honorable mention(s):</b><br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/greens-mini-golf/id6815742588\" target=\"_blank\">Greens: Mini-golf</a>",
+      " - I was never a fan of playing daily missions/quests/etc. But then came Greens, and it will stay on my iPhone for a long time to come. ",
+      "But that's just one small part of the game. With a variety of courses (with more being constantly added), modes, and challenges, this is by far the best mini-golf game on the App Store. ",
+      "And it lost the GOTY title only by a gimme.<br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/rogueslide/id6747688305\" target=\"_blank\">RogueSlide</a>",
+      " - The reason RogueSlide is on the list is that, for whatever reason, it reminded me of Doodle Jump. As addictive as only mobile games can be.<br/><br/>"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Best Apple Arcade&trade; games of 2026",
+    "icon": "img/logo.png",
+    "date": "2026-12-30",
+    "verdict": [
+      "Plus games aside, there were a couple of cool games released this year on Apple's&trade; subscription service that I enjoyed.<br/><br/>",
+      "<b>My Apple Arcade&trade; game of the year 2026 is:</b><br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/perchang-world/id6477922353\" target=\"_blank\">Perchang World</a>",
+      " - I think my glowing thoughts in the finished games list say it all. I just wish there were more games like this released on the service.<br/><br/>",
+      "<b>Honorable mention(s):</b><br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/solitaire-ish/id6746262752\" target=\"_blank\">solitaire(ish)</a>",
+      " - An interesting roguelike approach to solitaire by one of my all-time favorite devs. ",
+      "But having a successful run is quite easy, and I didn't get hooked on unlocking everything the game has to offer, so it was over for me far too quickly.<br/><br/>"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Best high-score chasers of 2026",
+    "icon": "img/logo.png",
+    "date": "2026-12-30",
+    "verdict": [
+      "I usually don't play many high-score chasers, but there were a couple this year that, for various reasons, caught my eye (and fingers).<br/><br/>",
+      "<b>My high-score chaser of the year 2026 is:</b><br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/a-fools-errand/id6812658213\" target=\"_blank\">A Fool's Errand</a>",
+      " - As I'm a sucker for handheld consoles since my early childhood, I've always wanted to get a Playdate, but it's not available in my country. ",
+      "When I learned that one of the games from that console had arrived on the App Store, it was an instant purchase. And it's great and a keeper. ",
+      "Oh, and it has an even better Watch version, which kind of replaces the Playdate's crank experience.<br/><br/>",
+      "<b>Honorable mention(s):</b><br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/pocket-midway/id6826606004\" target=\"_blank\">Pocket Midway</a>",
+      " - I was a little skeptical when I first launched this game, but I was very pleasantly surprised by how good it is.",
+      "It's fun, has great physics, and its dev keeps updating it and is very supportive. If you like these machines, definitely pick this one up.<br/><br/>"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Not finished games of 2026",
+    "icon": "img/logo.png",
+    "date": "2026-12-30",
+    "verdict": [
+      "Compared to previous years, I focused a little more on games that were actually released in 2026. Crappy ports aside, many interesting games came out. ",
+      "Too many to finish them all. Below is a list of games I started and enjoyed but haven't finished yet. ",
+      "All were created by lovely devs who I think deserve a shout-out this year.<br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/momental-sliding-maze-puzzle/id6745159953\" target=\"_blank\">Momental: Sliding Maze Puzzle</a>",
+      " - A great sliding puzzle game where my perfectionism is getting in my way. ",
+      "As I want to solve every puzzle in the minimum number of moves and within the time limit, it just takes me longer to finish than I expected. ",
+      "But I will definitely continue in 2027.<br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/pight/id6752226126\" target=\"_blank\">Pight</a>",
+      " - Another brain-melting puzzle game inspired by the redstone mechanics in a hugely popular game. ",
+      "The difficulty ramps up quite significantly with every level, but my plan is to push on in 2027.<br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/dots-good-offline-puzzle-game/id6749223709\" target=\"_blank\">Dots Good! Offline Puzzle Game</a>",
+      " - A bubble-popping puzzle game with nice physics. The dev is trying a different monetisation model with this game, which doesn't completely fit my premium rules. ",
+      "But if you like the core idea, Dots Good! is a fun and very polished experience.<br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/hide-check/id6820404295\" target=\"_blank\">Hide & Check</a>",
+      " - Another fantastic puzzle game by the author of ArcFlush. Again, the only reason it's not on my finished list is simply that it has quite a lot of levels. ",
+      "If you like Minesweeper, this one is a no-brainer.<br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/castle-combo/id6798749152\" target=\"_blank\">Castle Combo</a>",
+      " - It was love at first sight when I saw the beautiful art of Castle Combo. It's a board game adaptation that plays almost like a puzzle game. ",
+      "It's a joy to play, but I wasn't able to squeeze it into my 2026 schedule.<br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/crosshue-colour-crossword/id6823928916\" target=\"_blank\">Crosshue: Colour Crossword</a>",
+      " - As I've already mentioned with a few games, the only drawback of Crosshue is that it has a lot of levels. But is that a bad thing? ",
+      "Definitely not! Crosshue is simple, but extremely well-made and is my go-to game for short puzzle sessions in 2026.<br/><br/>",
+      "<a href=\"https://apps.apple.com/us/app/doodle-please-draw-physics/id6818445476\" target=\"_blank\">Doodle, Please! - Draw Physics</a>",
+      " - This is a joyride down memory lane to the golden age of mobile games. ",
+      "It's a physics-based drawing game in the vein of games we played 10+ years ago.",
+      "If you like the sound of that, then it deserves your attention.<br/><br/>"
+    ]
+  },
+  {
     "id": 6,
     "title": "*OTY 2025",
     "icon": "img/logo.png",
