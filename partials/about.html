@@ -10,15 +10,14 @@
     </span>
     <span x-show="aboutExpanded" x-transition.opacity.duration.150ms>
         After finishing a few, I started keeping a private list. Once I finished more than 300, I decided to share my
-        list online along with my ratings and thoughts. Every now and then, I write a blog post about them. And recently,
+        list online along with my ratings and thoughts. Every now and then, I write a blog post about them. And
+        recently,
         I enjoy beta testing them. By finishing, I mean I've seen the "thanks for playing" screen or the credits roll.
         And by premium, I mean games I pay for upfront to get the full experience. I'm also fine with trying games for
         free and then paying to unlock content. I consider games available through subscription services like Apple
         Arcade&trade; or Netflix&trade; premium as well. However, I avoid games that include purchases to remove ads or
         use double currencies. There are a few exceptions in my list, each with its own reason.
     </span>
-    <a href="#" x-show="aboutDirectLink && !aboutExpanded"
-        x-on:click.prevent="aboutExpanded = true">More...</a>
-    <a href="#" x-show="aboutDirectLink && aboutExpanded"
-        x-on:click.prevent="aboutExpanded = false">Less...</a>
+    <a href="#" x-show="aboutDirectLink && !aboutExpanded" x-on:click.prevent="aboutExpanded = true">More...</a>
+    <a href="#" x-show="aboutDirectLink && aboutExpanded" x-on:click.prevent="aboutExpanded = false">Less...</a>
 </p>
