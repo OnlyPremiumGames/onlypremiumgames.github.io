@@ -12,7 +12,7 @@
     <link rel="apple-touch-icon" href="img/icon180.png">
     <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css">
     <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">
-    <link rel="stylesheet" type="text/css" href="/css/style.css">
+    <link rel="stylesheet" type="text/css" href="/css/style.css?v=4">
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <script defer async data-host="onlypremium.games" src="https://liteanalytics.com/lite.js"></script>
 </head>
@@ -26,7 +26,7 @@
     <main class="container">
 
         <h3>Contact</h3>
-        <div x-data="{ headerHTML: '' }"
+        <div x-data="{ headerHTML: '', aboutDirectLink: /^#\/\d+/.test(window.location.hash), aboutExpanded: !/^#\/\d+/.test(window.location.hash) }"
             x-init="fetch('/partials/about.html').then(r => r.text()).then(html => headerHTML = html)">
             <div x-html="headerHTML"></div>
         </div>
@@ -41,20 +41,20 @@
             Contact
         </h3>
         <div>
-            <table>
+            <table style="table-layout: fixed">
                 <tbody>
                     <tr>
                         <td class="centered no-border">
-                            <a href="mailto:hello@onlypremium.games"><img src="img/email.svg"></img></a>
+                            <a href="mailto:hello@onlypremium.games"><img class="contact-icon" src="img/email.svg"></img></a>
                         </td>
                         <td class="centered no-border">
                             <a href="https://bsky.app/profile/keyplayermaek.bsky.social" target="_blank">
-                                <img width="200" src="img/bluesky.svg"></img>
+                                <img class="contact-icon" src="img/bluesky.svg"></img>
                             </a>
                         </td>
                         <td class="centered no-border">
                             <a href="https://bsky.app/profile/keyplayermaek.bsky.social" target="_blank">
-                                <img src="img/bluesky.svg"></img>
+                                <img class="contact-icon" src="img/bluesky.svg"></img>
                             </a>
                         </td>
                     </tr>

@@ -68,6 +68,21 @@ td.rating {
 td.centered {
   text-align: center;
   width: 33.33%;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+td.centered>a {
+  display: block;
+  width: 100%;
+}
+
+img.contact-icon {
+  display: block;
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  margin: 0 auto;
 }
 
 td.app-icon {
